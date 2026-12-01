@@ -38,11 +38,11 @@
 <hr>
 
 <p align="center">
-  [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
+  <img src="https://github-stats-extended.vercel.app/api?username=sasirufonseka&show_icons=true&include_all_commits=true&theme=github_dark_dimmed"
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sasirufonseka&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=sasirufonseka&langs_count=4&theme=github_dark_dimmed" />
 </p>
 
 ---
